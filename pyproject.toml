@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eth-tx-signer"
+version = "1.0.0"
+description = "Sign Ethereum transactions offline: EIP-1559 and legacy EIP-155. Broadcast-ready hex out."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [{ name = "deyman12" }]
+keywords = ["ethereum", "signing", "eip1559", "offline"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security :: Cryptography",
+]
+
+[project.urls]
+Homepage = "https://github.com/deyman12/eth-tx-signer"
+
+[project.scripts]
+eth-tx-signer = "eth_tx_signer.cli:main"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]
